@@ -1,0 +1,24 @@
+imm_ukf_pda:
+    ros__parameters:
+        gating_thres: 9.23
+        gate_probability: 0.99
+        detection_probability: 0.9
+        life_time_thres: 8
+        static_velocity_thres: 0.3
+        static_num_history_thres: 3
+        prevent_explosion_thres: 1000.0
+        merge_distance_threshold: 0.3
+        use_sukf: false
+        tracking_frame: "/world"
+naive_motion_predict:
+    ros__parameters:
+        interval_sec: 0.1
+        num_prediction: 20
+        sensor_height: 2.0
+        filter_out_close_object_threshold: 1.0
+ukf_track_visualization:
+    ros__parameters:
+        object_speed_threshold: 0.1
+        arrow_speed_threshold: 0.2
+        marker_display_duration: 0.5
+
